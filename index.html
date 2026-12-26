@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oral Medicine, explained from zero</title><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🦷</text></svg>">
+<link rel="stylesheet" href="app/style.css"></head><body>
+<header><button id="bMenu" class="ghost">☰ Parts</button><div id="ttl"><b id="tPart"></b><span id="tScene"></span></div><button id="bGloss" class="ghost">📖 Word list</button><button id="bPics" class="ghost">📷 Photos</button><button id="bNotes" class="ghost">⚠️ Check notes</button></header>
+<main><div id="stageBox"><canvas id="cv" aria-label="Animated illustration"></canvas><button id="photo" type="button" aria-label="Enlarge the photo"><img id="phImg" alt=""><span id="phCap"></span><small id="phBy"></small></button><button id="bigPlay" aria-label="Play">▶</button></div>
+<aside id="cards"><h2>Words explained</h2><div id="cardList"></div></aside></main>
+<section id="subs" aria-live="off"><div id="tags"><span id="src"></span><span id="exam" hidden>★ Exam point</span></div><p id="line"></p></section>
+<footer><div id="bar"><div id="fill"></div><div id="ticks"></div></div><div id="ctl">
+<button id="bPrev" title="Previous chapter (Shift + ←)">⏮</button><button id="bBack" title="Back 5 seconds (←)">−5s</button><button id="bPlay" title="Play or pause (Space)">▶</button><button id="bFwd" title="Forward 5 seconds (→)">+5s</button><button id="bNext" title="Next chapter (Shift + →)">⏭</button>
+<span id="time">0:00</span><span class="sp"></span>
+<label>Speed <select id="speed"><option>0.75</option><option>0.9</option><option selected>1</option><option>1.15</option><option>1.3</option><option>1.5</option><option>1.75</option></select></label>
+<label>Volume <input id="vol" type="range" min="0" max="1" step="0.05" value="1"></label>
+<button id="bPh" class="on" title="Real photos on or off (P)">📷</button><button id="bCC" class="on" title="Subtitles on or off (C)">CC</button><button id="bFull" title="Full screen (F)">⛶</button></div></footer>
+<div id="drawer" class="drawer" hidden><div class="dhead"><b>All parts and chapters</b><button class="x">✕</button></div><div class="dbody" id="partList"></div></div>
+<div id="gloss" class="drawer right" hidden><div class="dhead"><b>Every word and medicine explained</b><button class="x">✕</button></div><input id="gq" type="search" placeholder="Search a word or medicine"><div class="dbody" id="glossList"></div></div>
+<div id="notes" class="drawer right" hidden><div class="dhead"><b>Points in the PDF to check</b><button class="x">✕</button></div><div class="dbody" id="noteList"></div></div>
+<div id="pics" class="drawer right wide" hidden><div class="dhead"><b>Real photos in these lessons</b><button class="x">✕</button></div><div class="dbody" id="picList"></div></div>
+<div id="big" hidden><button class="x" id="bigX" aria-label="Close">✕</button><img id="bigImg" alt=""><p id="bigCap"></p><small id="bigBy"></small></div>
+<audio id="au" preload="auto"></audio>
+<script>window.PARTS=[];</script>
+<script src="app/core.js"></script><script src="app/kits1.js"></script><script src="app/kits2.js"></script><script src="app/kits3.js"></script><script src="app/kits4.js"></script>
+<script src="app/photos.js"></script>
+<!--DATA-->
+<script src="app/data/part00.js"></script><script src="app/data/part01.js"></script><script src="app/data/part02.js"></script><script src="app/data/part03.js"></script><script src="app/data/part04.js"></script><script src="app/data/part05.js"></script><script src="app/data/part06.js"></script><script src="app/data/part07.js"></script><script src="app/data/part08.js"></script><script src="app/data/part09.js"></script><script src="app/data/part10.js"></script><script src="app/data/part11.js"></script>
+<script src="app/engine.js"></script></body></html>
